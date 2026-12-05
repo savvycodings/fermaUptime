@@ -11,13 +11,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 499,
-    "timeDay": 147,
-    "timeWeek": 104,
-    "timeMonth": 359,
+    "timeDay": 238,
+    "timeWeek": 144,
+    "timeMonth": 302,
     "timeYear": 533,
-    "dailyMinutesDown": {
-      "2025-12-05": 29
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Fermah Docs",
@@ -30,13 +28,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 215,
-    "timeDay": 134,
-    "timeWeek": 96,
-    "timeMonth": 297,
-    "timeYear": 186,
+    "time": 214,
+    "timeDay": 107,
+    "timeWeek": 105,
+    "timeMonth": 293,
+    "timeYear": 185,
     "dailyMinutesDown": {
-      "2025-12-05": 29,
       "2026-01-04": 17,
       "2026-01-13": 18
     }
@@ -52,14 +49,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 360,
-    "timeDay": 1027,
-    "timeWeek": 895,
-    "timeMonth": 863,
-    "timeYear": 451,
-    "dailyMinutesDown": {
-      "2025-12-05": 29
-    }
+    "time": 363,
+    "timeDay": 839,
+    "timeWeek": 981,
+    "timeMonth": 853,
+    "timeYear": 454,
+    "dailyMinutesDown": {}
   },
   {
     "name": "Fermah Testnet",
@@ -67,19 +62,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.fermah.xyz.ico",
     "slug": "fermah-testnet",
     "status": "down",
-    "uptime": "59.34%",
+    "uptime": "59.22%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "32.01%",
-    "time": 91,
-    "timeDay": 93,
-    "timeWeek": 181,
-    "timeMonth": 145,
+    "uptimeYear": "31.66%",
+    "time": 92,
+    "timeDay": 92,
+    "timeWeek": 163,
+    "timeMonth": 141,
     "timeYear": 90,
     "dailyMinutesDown": {
-      "2025-12-05": 29,
-      "2026-12-04": 44,
+      "2026-12-05": 429,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
